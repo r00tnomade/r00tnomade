@@ -15,12 +15,11 @@
     <td width="70%" valign="top">
       <b>Hey! I'm r00tnomade.</b>
       <br><br>
-      Security student and opsec enthusiast with a sharp eye for breaking systems and building robust defenses. I dive deep into CVEs, reverse-engineer complex targets, and develop practical offensive tools that deliver results.
+      Operating at the raw intersection where artificial intelligence meets iron and silicon. I live for building high-performance ML pipelines, hacking together bleeding-edge neural architectures, and wringing every drop of performance out of low-level systems. No fluff, just relentless engineering. Always down to trade ideas with people who build cool, complex things.
       <br><br>
-      <b>* Specializing in red teaming, cloud security, and low-level systems</b><br>
-      <b>* Hands-on vulnerability research and malware analysis</b><br>
-      <b>* Passionate about counter-surveillance techniques and privacy</b><br>
-      <b>* Always open to meaningful conversations or collaborations — feel free to reach out.</b>
+      <b>* Architecting and pushing the limits of modern AI, ML models, and vision systems</b><br>
+      <b>* Obsessed with low-level optimization and squeezing maximum speed out of hardware</b><br>
+      <b>* Supercharging development through advanced, custom AI-driven workflows and agent loops</b><br>
     </td>
     <td width="30%" valign="middle" align="center">
       <img src="./2f14059370f0f119fc38ea4907ec26d7.gif" width="100%">
