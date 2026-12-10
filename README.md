@@ -11,11 +11,4 @@ I want to use AI and robotics to help people regain or expand what they can do. 
 
 [LinkedIn](https://www.linkedin.com/in/samiadammoughli) · [Website](https://r00tnomade.github.io)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg">
-  <img width="420" src="assets/network-light.svg" alt="A signal passing through a small neural network">
-</picture>
-
 <br clear="right">
-
-<sub>Animations built with <a href="https://github.com/kailashsr38/ascii-magic-art">ascii-magic-art</a> (MIT).</sub>
