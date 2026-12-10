@@ -3,7 +3,7 @@
   <img align="right" width="270" src="assets/helix-light.svg" alt="Turning ASCII double helix">
 </picture>
 
-# Sami Adam Moughli
+### Sami Adam Moughli
 
 I study Computer Engineering at TH Mannheim. As a student researcher at A²IR, I work on camera-based tactile sensing for robotic fingertips.
 
