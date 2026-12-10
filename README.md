@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/helix-dark.svg">
-  <img align="right" width="270" src="assets/helix-light.svg" alt="Turning ASCII double helix">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/helix-dark-v2.svg">
+  <img align="right" width="270" src="assets/helix-light-v2.svg" alt="Turning ASCII double helix">
 </picture>
 
 ### Sami Adam Moughli
