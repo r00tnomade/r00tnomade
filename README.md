@@ -5,10 +5,9 @@
 
 ### Sami Adam Moughli
 
-I study Computer Engineering at TH Mannheim and work as a student researcher at A²IR.
+Studying Computer Engineering at TH Mannheim, researching applied AI and robotics at A²IR.
 
-I'm interested in how AI and robotics can expand human capabilities and improve people's lives. 
-My interests span intelligent systems, robotics, medicine, neuroscience, and biology, particularly where these fields intersect.
+I'm drawn to how machines can learn to perceive, understand and interact with the world. What matters to me is putting that intelligence to good use: helping people regain abilities, make better decisions and turn science fiction into reality.
 
 [LinkedIn](https://www.linkedin.com/in/samiadammoughli) · [Website](https://r00tnomade.github.io)
 
